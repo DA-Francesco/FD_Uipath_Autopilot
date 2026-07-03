@@ -1,0 +1,12 @@
+﻿{
+  "Name": " Dashboard",
+  "Type": "Screen",
+  "Id": "j_zQK-TT7E-WFi0jgSLN0Q",
+  "Reference": "Vzbws-ZA5k2IRka8NEZvGQ/j_zQK-TT7E-WFi0jgSLN0Q",
+  "ParentRef": "Vzbws-ZA5k2IRka8NEZvGQ/YjDAk3D3j0ijV0khIWVsLA",
+  "Created": "2026-07-02T06:21:19.1525955Z",
+  "Updated": "2026-07-02T06:21:19.1525955Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

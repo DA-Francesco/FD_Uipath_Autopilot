@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Login",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Rrc0DFzAO0mw6CaXl5opPw",
+  "Reference": "Vzbws-ZA5k2IRka8NEZvGQ/Rrc0DFzAO0mw6CaXl5opPw",
+  "ParentRef": "Vzbws-ZA5k2IRka8NEZvGQ/BLBHNldjRkOV3J8IVckUxw",
+  "Created": "2026-07-02T06:21:18.9302568Z",
+  "Updated": "2026-07-02T06:21:18.9302568Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

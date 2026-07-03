@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://cloud.uipath.com/francisbdias/defaulttenant/testmanager_",
+  "defaultProject": {
+    "id": "baf288e6-2883-0000-c278-0b49d6466531",
+    "name": "TestAutoPilot",
+    "key": "TAP"
+  }
+}
